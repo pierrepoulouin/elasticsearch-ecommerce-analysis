@@ -1,0 +1,66 @@
+{
+  "took": 12,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 2407,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "top_terms": {
+      "doc_count_error_upper_bound": 0,
+      "sum_other_doc_count": 2360,
+      "buckets": [
+        {
+          "key": "",
+          "doc_count": 37
+        },
+        {
+          "key": "I purchased this and another eva franco dress during retailer's recent 20% off sale. i was looking for dresses that were work appropriate, but that would also transition well to happy hour or date night. they both seemed to be just what i was looking for. i ordered a 4 regular and a 6 regular, as i am usually in between sizes. the 4 was definitely too small. the 6 fit, technically, but was very ill fitting. not only is the dress itself short, but it is very short-waisted. i am only 5'3\", but it fe",
+          "doc_count": 2
+        },
+        {
+          "key": "#childsize. not sure where this went wrong but it's going back immediately. always wear a 0-2 in retailerpologist skirts, this size 0 runs at least two sizes too small. the material is beautiful, but if i got the size i needed i would be entirely swallowed by fabric. so disappointing.",
+          "doc_count": 1
+        },
+        {
+          "key": "... for the model to look like this?\npros: nice quality. the colors of the blue version, at least, are rich and beautiful. note that the dark color pictured is really brown, not black. the colors are also much brighter than they appear in the picture. it is a medium to heavy weight sweater knit which is well suited for fall-winter. it is layered over a bright navy poly slip.\ncons: i am 5'8 135# . i looked like i was wearing a circus tent in med. the sleeves were more dolman than fitted. i imagin",
+          "doc_count": 1
+        },
+        {
+          "key": "....that's what i look like wearing this dress. a sad, sad, sack. the fabric is less than ideal, and there is no shape to speak of. i love that it has pockets but that's about it. there was just way too much fabric for a petite person. this dress has got to be good on someone, sadly that person was not me.",
+          "doc_count": 1
+        },
+        {
+          "key": "1. i like a shorter jacket, but this one was poorly made and poorly fit.\n\n2. the sleeves were way too tight. i'm a size 10 or 12, and the large which would be a 14 had tight sleeves that wrinkled up my arms, and the hem of the sleeve turned inside out.\n\n3. i ordered both a medium (size 10) and a large (size 14) , and neither hung right. the m too tight, and the large too loose in the body and too tight in the sleeves.\n\n4. very polyester with lots of static.\n\n5. cute idea, but not very good in pe",
+          "doc_count": 1
+        },
+        {
+          "key": "1. i'm 5'6\" tall with a short waist and long legs, and this skirt came all the way down to my ankles. i would have kept it if it had stopped mid-calf like in the photo.\n\n2. i'm 38-32-40 and the size 12 fit me perfectly in the waist hip area, so i would say it runs true to size.\n\n3. the buttons lay nice and flat over the tummy, so that's a plus. at least you don't have to undo them to go to the bathroom.",
+          "doc_count": 1
+        },
+        {
+          "key": "1. this looks so cute on the model, doesn't it? i have no idea where you wear a suit with hot pants, but it looks cute.\n\n2. that said, keep in mind the model is probably 6 feet 10 inches tall. i'm 5 feet 6 inches tall, and this jacket came down to my knees. i'm not kidding. the 3/4 length sleeves were at my wrist, so more like 7/8 sleeves.\n\n3. i'm normally a size 12 in cartonnier jackets, but this only comes s, m or l. the medium is really a size 10, which was too tight across the shoulders and",
+          "doc_count": 1
+        },
+        {
+          "key": "1.) if you look at the 4th photo of the grey shirt and zoom in you can get an accurate view of the back: this shirt is attached in not one, but two places in the back (in the photos of the black shirt it looks like it is only attached, or \"knotted\" in one place, and that is not the case). disappointing. \r\n----------\r\n2.) unless you want to wear this as an off-the-shoulder shirt with a strapless bra size down. caveat: sizing down will become problematic though for those with large arms as the sle",
+          "doc_count": 1
+        },
+        {
+          "key": "3 tags - one quite huge (about 2'' by 3'') - very itchy. so i cut out the tags and they are sewn with some kind of hard poky plasticy thread - now even more itchy! i will have to wear these inside out.",
+          "doc_count": 1
+        }
+      ]
+    }
+  }
+}

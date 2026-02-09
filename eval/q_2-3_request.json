@@ -1,0 +1,10 @@
+{
+  "size": 0,
+  "aggs": {
+    "unique_classes": {
+      "cardinality": {
+        "field": "Class Name"
+      }
+    }
+  }
+}

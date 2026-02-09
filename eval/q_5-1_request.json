@@ -1,0 +1,18 @@
+{
+  "size": 0,
+  "query": {
+    "range": {
+      "Rating": {
+        "gte": 4
+      }
+    }
+  },
+  "aggs": {
+    "top_terms": {
+      "terms": {
+        "field": "Review Text.keyword",
+        "size": 10
+      }
+    }
+  }
+}

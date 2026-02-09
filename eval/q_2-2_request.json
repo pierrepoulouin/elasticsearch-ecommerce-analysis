@@ -1,0 +1,10 @@
+{
+  "size": 0,
+  "aggs": {
+    "unique_departments": {
+      "cardinality": {
+        "field": "Department Name"
+      }
+    }
+  }
+}

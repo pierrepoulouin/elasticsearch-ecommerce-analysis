@@ -1,0 +1,18 @@
+{
+  "size": 0,
+  "aggs": {
+    "by_class": {
+      "terms": {
+        "field": "Class Name",
+        "size": 30
+      },
+      "aggs": {
+        "average_rating": {
+          "avg": {
+            "field": "Rating"
+          }
+        }
+      }
+    }
+  }
+}

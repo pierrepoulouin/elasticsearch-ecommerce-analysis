@@ -1,0 +1,48 @@
+{
+  "eval": {
+    "mappings": {
+      "properties": {
+        "Age": {
+          "type": "integer"
+        },
+        "Class Name": {
+          "type": "keyword"
+        },
+        "Clothing ID": {
+          "type": "integer"
+        },
+        "Department Name": {
+          "type": "keyword"
+        },
+        "Division Name": {
+          "type": "keyword"
+        },
+        "Positive Feedback Count": {
+          "type": "integer"
+        },
+        "Rating": {
+          "type": "integer"
+        },
+        "Recommended IND": {
+          "type": "boolean"
+        },
+        "Review Text": {
+          "type": "text",
+          "fields": {
+            "keyword": {
+              "type": "keyword"
+            }
+          }
+        },
+        "Title": {
+          "type": "text",
+          "fields": {
+            "keyword": {
+              "type": "keyword"
+            }
+          }
+        }
+      }
+    }
+  }
+}
